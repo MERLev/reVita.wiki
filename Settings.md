@@ -1,4 +1,4 @@
-Contains links to settings submenus
+Change reVIta settings
 
 ### Menu entries
 * [Global](Settings#global)
