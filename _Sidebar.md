@@ -13,7 +13,7 @@
     * Global
     * Popups
     * Hotkeys
-  * Save Manager
+  * [Save Manager](Save-Manager)
   * [Developer](Developer)
     * [Show hooks](Developer#show-hooks)
     * [Show buttons](Developer#show-buttons)
