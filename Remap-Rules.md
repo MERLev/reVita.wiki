@@ -5,7 +5,7 @@ Create / Edit / Remove remap rules here. Up to 50 per profile is allowed.
 * Use **L1** to toggle 'sticky' mode (Default: **OFF**). When 'sticky' mode is enabled, rule will remain active, until you trigger it again.
 * Use **R1** to toggle 'turbo' mode (Default: **OFF**). When turbo mode, rule is activated in short bursts, duration of witch could be set under [Profile>Turbo](Profile#turbo) menu.
 
-## Creating new rule
+## Create new rule
 ### Start by selecting what input behaviour you want to change:
 * **Buttons** - [buttons](Buttons) and button combinations.
 * **Left Analog stick** - left analog stick. Left / Right / Up / Down directions could be chosen.
