@@ -1,5 +1,10 @@
 Contains links to settings submenus
 
+### Menu entries
+* [Global](Settings#global)
+* [Popups](Settings#popups)
+* [Hotkeys](Settings#hotkeys)
+
 ## Global
   Holds global settings
   * **Plugin enabled** (Default: ON) - toggles the state of reVita plugin.
