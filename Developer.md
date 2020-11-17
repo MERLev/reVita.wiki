@@ -1,6 +1,6 @@
 Contains info/tool useful for developer.
 
-###Menu entries
+### Menu entries
 * [Show hooks](Developer#show-hooks)
 * [Show buttons](Developer#show-buttons)
 
