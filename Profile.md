@@ -2,7 +2,7 @@ Edit profile for currently running app. \
 **SELECT** could be used to toggle between Primary and Secondary profiles.
 
 ## [Remap rules](remap-rules)
-Change [remap rules](remap-rules).
+Add/remove [remap rules](remap-rules).
 
 ## Analog sticks
 Change options for analog sticks 
