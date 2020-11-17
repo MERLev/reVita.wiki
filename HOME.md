@@ -1,3 +1,5 @@
+#Welcome to the reVita wiki!
+
 ## Navigation
 * Main Menu
   * Profile
