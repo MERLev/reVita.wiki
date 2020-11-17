@@ -21,6 +21,7 @@ Start by selecting what input behaviour you want to change:
   * **Bottom Right zone** - bottom right quarter of the touchpanel.
   * **Custom zone** - set your own touchzone using analog sticks to move corners, or dpad to change coordinates.
 * **Back touch panel** - Rear touch panel. Avaliable touch zones are same, as for **Front touch panel**.
+
 Now, select what action should be triggered:
 
 
