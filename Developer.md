@@ -1,4 +1,3 @@
-## Developer
 Contains links to submenus useful for testing.
 
 ***
