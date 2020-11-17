@@ -2,14 +2,14 @@ Edit profile for currently running app. \
 **SELECT** could be used to toggle between Primary and Secondary profiles.
 
 ### Menu entries
-    * [Remap rules](Remap-Rules)
-    * [Analog sticks](Profile#analog-sticks)
-    * [Touch](Profile#touch)
-    * [Gyroscope](Profile#gyroscope)
-    * [Controller](Profile#controller)
-    * [Turbo](Profile#turbo)
-    * [Compatibility](Profile#compatibility)
-    * [Manage profiles](Profile#manage-profiles)
+* [Remap rules](Remap-Rules)
+* [Analog sticks](Profile#analog-sticks)
+* [Touch](Profile#touch)
+* [Gyroscope](Profile#gyroscope)
+* [Controller](Profile#controller)
+* [Turbo](Profile#turbo)
+* [Compatibility](Profile#compatibility)
+* [Manage profiles](Profile#manage-profiles)
 
 ## [Remap rules](remap-rules)
 Add/remove [remap rules](remap-rules).
