@@ -10,7 +10,7 @@ Contains links to settings submenus
 ## Popups
   Used to enable/disable popups.
 ## Hotkeys
-  Used to set up global hotkeys
+  Used to set up global hotkeys using available [buttons](Buttons)
   * **reVita**
     * **Open menu** (Default: **START**+**SQUARE**) - open reVita menu 
     * **Safe Start** (Default: **START**) - hold when starting app, to enter 'Safe Start' mode.
