@@ -16,7 +16,7 @@
     * Popups
     * Hotkeys
   * Save Manager
-  * Developer
+  * [Developer](Developer)
     * Show hooks
     * Show buttons
   * Credits
