@@ -1,5 +1,5 @@
 ## Navigation
-* Main Menu
+* [Main Menu](Main-Menu)
   * [Profile](Profile)
     * [Remap rules](Remap-Rules)
     * [Analog sticks](Profile#analog-sticks)
