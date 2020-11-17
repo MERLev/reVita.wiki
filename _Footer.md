@@ -1,1 +1,1 @@
-[HOME](HOME)
+[HOME](HOME) | | [Profile](Profile) | [Settings](Settings) | [Save Manager](Save-Manager) | [Developer](Developer) | [Credits](Credits)
