@@ -9,10 +9,10 @@
     * Turbo
     * Compatibility
     * Manage profiles
-  * Settings
-    * Global
-    * Popups
-    * Hotkeys
+  * [Settings](Settings)
+    * [Global](Settings#global)
+    * [Popups](Settings#popups)
+    * [Hotkeys](Settings#hotkeys)
   * [Save Manager](Save-Manager)
   * [Developer](Developer)
     * [Show hooks](Developer#show-hooks)
