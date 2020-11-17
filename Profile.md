@@ -27,6 +27,28 @@ Change option for touchpads
     * **Native** (Default: **OFF**) - shows touch pointers, when you touch touchpads. Works for ds4 touchpanel too.
 
 ## Gyroscope
+Configure gyroscope
+* **General**
+  * **Used ds34motion** (Default: **ON**) - enables use of ds34motion. Overrides vita's gyroscope.
+  * **Auto Analog Deadzone** (Default: **ON**) - anables deadzone to native analog sticks, if **_gyro > analog_** remapping rule is active.
+  * **Deadband** (Default: **'Game default'**) - can override app deadband (internal gyro deadzone) settings. Setting to OFF will greatly improve sensitivity in FPS games, at the cost of some shaking.
+* **Sensitivity** - controls how gyroscope movements are scaled to analog stick output.
+  * **X Axis** (Default: 25) - set sensitivity (1-100 %) of gyroscope _**left<>right**_ movement.
+  * **Y Axis** (Default: 25) - set sensitivity (1-100 %) of gyroscope _**up<>down**_ movement.
+  * **Z Axis** (Default: 25) - set sensitivity (1-100 %) of gyroscope _**roll left<>roll**_ right movement.
+* **Deadzone** - use it to ignore Slightest movements. No reason to use with deadband set to ON.
+  * **X Axis** (Default: 0) - set deadzone (1-100 %) of gyroscope _**left<>right**_ movement.
+  * **Y Axis** (Default: 0) - set deadzone (1-100 %) of gyroscope _**up<>down**_ movement.
+  * **Z Axis** (Default: 0) - set deadzone (1-100 %) of gyroscope _**roll left<>roll**_ right movement.
+* **Anti-Deadzone** - use it to override app deadzone settings for Analog sticks. High values will cause drift.
+  * **X Axis** (Default: 20) - set anti-deadzone (1-100 %) of gyroscope _**left<>right**_ movement.
+  * **Y Axis** (Default: 20) - set anti-deadzone (1-100 %) of gyroscope _**up<>down**_ movement.
+  * **Z Axis** (Default: 20) - set anti-deadzone (1-100 %) of gyroscope _**roll left<>roll**_ right movement.
+* **Calibration** - used in Fligt/Racing mode to keep "Center" position.
+  * **Calibrate now** calibrate gyroscope by setting axis values, using current position as "Center".
+  * **X Axis** (Default: 0) - set calibration value (-1000-1000) of gyroscope _**left<>right**_ movement.
+  * **Y Axis** (Default: 0) - set calibration value (-1000-1000) of gyroscope _**up<>down**_ movement.
+  * **Z Axis** (Default: 0) - set calibration value (-1000-1000) of gyroscope _**roll left<>roll**_ right movement.
 
 ## Controller
 Options for controllers. \
