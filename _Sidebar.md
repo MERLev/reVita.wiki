@@ -1,14 +1,14 @@
 ## Navigation
 * Main Menu
-  * Profile
-    * Remap rules
-    * Analog sticks
-    * Touch
-    * Gyroscope
-    * Controller
-    * Turbo
-    * Compatibility
-    * Manage profiles
+  * [Profile](Profile)
+    * [Remap rules](Remap-Rules)
+    * [Analog sticks](Profile#analog-sticks)
+    * [Touch](Profile#touch)
+    * [Gyroscope](Profile#gyroscope)
+    * [Controller](Profile#controller)
+    * [Turbo](Profile#turbo)
+    * [Compatibility](Profile#compatibility)
+    * [Manage profiles](Profile#manage-profiles)
   * [Settings](Settings)
     * [Global](Settings#global)
     * [Popups](Settings#popups)
