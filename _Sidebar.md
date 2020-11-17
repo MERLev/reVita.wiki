@@ -17,4 +17,4 @@
   * [Developer](Developer)
     * [Show hooks](Developer#show-hooks)
     * [Show buttons](Developer#show-buttons)
-  * Credits
+  * [Credits](Credits)
