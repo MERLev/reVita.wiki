@@ -1,6 +1,8 @@
-Contains links to submenus useful for testing.
+Contains info/tool useful for developer.
 
-***
+###Menu entries
+* [Show hooks](Developer#show-hooks)
+* [Show buttons](Developer#show-buttons)
 
 ### Show hooks
 Displays active input hooks
