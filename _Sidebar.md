@@ -16,5 +16,5 @@
   * Save Manager
   * [Developer](wiki/Developer)
     * [Show hooks](wiki/Developer#show-hooks)
-    * [Show buttons](wiki/Developer#show-hooks)
+    * [Show buttons](wiki/Developer#show-buttons)
   * Credits
