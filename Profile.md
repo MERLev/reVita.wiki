@@ -2,7 +2,7 @@ Edit profile for currently running app. \
 **SELECT** could be used to toggle between Primary and Secondary profiles.
 
 ### Menu entries
-* [Remap rules](Remap-Rules)
+* [Remap rules](Profile#remap-rules)
 * [Analog sticks](Profile#analog-sticks)
 * [Touch](Profile#touch)
 * [Gyroscope](Profile#gyroscope)
