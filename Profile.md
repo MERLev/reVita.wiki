@@ -42,5 +42,24 @@ Options for turbo mode
 
 ## Compatibility
 Compatibility options.
+  * **Enable System buttons (hack)** (Default: **OFF**) - allows you to properly remap volume buttons. Could cause crash on app start and some other issues.
+  * **Select/Cancel keys** (Default: **System default**) - allows to override Select/Cancel button layout on per-app basis. Unfortunately, it is rarly used by apps.
+  * **Delayed start** (Default: **10**) - allows to delay (0-60 ms) reVita initialization. Increasing it could fix app startup crashes.
+  * **Prevent flicker** (Default: **ON**) - prevents menu flicker in some apps. Will cause double displayed fps in PSVShell, when reVita menu is open. Could cause stuck inputs, if both reVita and PSVShell menus are open.
+  * **Clear screen on close** (Default: **OFF**) - adds one black frame after menu is closed.
 
 ## Manage profiles
+Manage app progfiles
+* **Local _%TITLEID%_** - profile for current app.
+  * **Save** - save profile for current app.
+  * **Load** - load profile for current app.
+  * **Reset** - reset profile to default values.
+  * **Delete** - delete profile of current app.
+* **Global default** - Global default profile is used if no app profile exists.
+  * **Save as global default** - save current profile as Global default.
+  * **Load from global default** - load Global default profile.
+  * **Reset global default** - reset Global default profile to default values.
+* **Shared** - shared profile is designed to share profile between apps.
+  * **Save as shared** - save current profile as shared one.
+  * **Load from shared** - load shared profile.
+  * **Reset shared** - reset shared profile to default values.
