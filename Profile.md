@@ -1,4 +1,4 @@
-Edit profile for currently running app.
+Edit profile for currently running app. \
 **SELECT** could be used to toggle between Primary and Secondary profiles.
 
 ## [Remap rules](remap-rules)
@@ -29,7 +29,7 @@ Change option for touchpads
 ## Gyroscope
 
 ## Controller
-Options for controllers.
+Options for controllers. \
 Also, shows connected controllers.
   * **Swap L2 R2 <> L1 R1** (Default: **OFF**) - swaps shoulder buttons.
   * **Vita as Virtual DS4** (Default: **OFF**) - creates virtual DS4 in port 1 using Vita inputs. Combined with minivitatv, allows to use Vita as Player1 controller in Adrenaline/Retroarch.
