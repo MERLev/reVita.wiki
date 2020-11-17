@@ -14,7 +14,7 @@
     * Popups
     * Hotkeys
   * Save Manager
-  * [Developer](wiki/Developer)
-    * [Show hooks](wiki/Developer#show-hooks)
+  * [Developer](Developer)
+    * [Show hooks](Developer#show-hooks)
     * [Show buttons](Developer#show-buttons)
   * Credits
