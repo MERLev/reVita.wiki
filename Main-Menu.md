@@ -1,4 +1,4 @@
-Shows **reVIta** status, **reVita** version and **%TITLEID%** of current app in the header. \
+Shows **reVita** status, **reVita** version and **%TITLEID%** of current app in the header. \
 **SELECT** could be used to enable/disable **reVita** plugin.
 
 ### Menu entries
