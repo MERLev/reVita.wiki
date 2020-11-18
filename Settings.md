@@ -7,11 +7,11 @@ Change reVIta settings
 
 ## Global
   Holds global settings
-  * **Plugin enabled** (Default: ON) - toggles the state of reVita plugin.
-  * **Save profile on close** (Default: ON) - automatically save current profile, when reVita menu is closed.
-  * **Animation** (Default: ON) - toggles menu open animation.
-  * **Propagate hotkeys** (Default: OFF) - decides if original inputs are sent when [hotkeys](#hotkeys) are used.
-  * **Themes** (Default: 'DARK') - select theme. Could be customised under **ux0:data/reVita/Themes** folder.
+  * **Plugin enabled** (Default: **ON**) - toggles the state of reVita plugin.
+  * **Save profile on close** (Default: **ON**) - automatically save current profile, when reVita menu is closed.
+  * **Animation** (Default: **ON**) - toggles menu open animation.
+  * **Propagate hotkeys** (Default: **OFF**) - decides if original inputs are sent when [hotkeys](#hotkeys) are used.
+  * **Themes** (Default: **DARK**) - select theme. Could be customised under **ux0:data/reVita/Themes** folder. Currently, only two themes are available, **DARK** and **LIGHT**, but they could be customised using text editor. 
 ## Popups
   Used to enable/disable popups.
 ## Hotkeys
