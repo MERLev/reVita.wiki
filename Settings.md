@@ -32,7 +32,7 @@ Change reVIta settings
     * **Kill App** (Default: **HOME**+**SELECT**) - kill currently running app.
     * **Brightness +** (Default: **START**+**VOLUME_UP**) increase brightness.
     * **Brightness -** (Default: **START**+**VOLUME_DOWN**) decrease brightness.
-  * **Savegame **
+  * **Savegame**
     * **Backup** (Default: **START**+**L1**) backup savegame for current app.
     * **Restore** (Default: **START**+**R1**) restore savegame from backup for current app.
     * **Remove backup** (Default: **NONE**) remove savegame backup for current app.
