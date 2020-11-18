@@ -1,4 +1,4 @@
-Change reVIta settings
+Change **reVIta** settings
 
 ### Menu entries
 * [Global](Settings#global)
