@@ -1,4 +1,4 @@
-Create / Edit / Remove remap rules here. Up to 50 per profile is allowed. 
+Create / Edit / Remove remap rules here. Up to 50 remap rules are allowed per profile. 
 * Use **\<create new remap rule\>** to add [new rule](#creating-new-rule) to the list. 
 * Use **SQUARE** to enable/disable (Default: **ON*) selected remap rule. 
 * Use **TRIANGLE** to toggle propagation mode (Default: **OFF*)  for selected rule. When propagation is enabled, remapped input would be sent alongside. emulated one. For example, if you enable propagation for a rule **CROSS**>**SQUARE**, pressing **CROSS**, will send both buttons, **CROSS** and **SQUARE** to the app, while with propagation disabled, only **SQUARE** will be sent. Propagation is ignored for **Gyroscope\>** rules.
