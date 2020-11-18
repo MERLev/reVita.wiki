@@ -1,5 +1,5 @@
 Edit profile for currently running app. \
-**SELECT** could be used to toggle between Primary and Secondary profiles.
+**SELECT** could be used to toggle between **Primary** and **Secondary** profiles.
 
 ### Menu entries
 * [Remap rules](Profile#remap-rules)
@@ -12,11 +12,11 @@ Edit profile for currently running app. \
 * [Manage profiles](Profile#manage-profiles)
 
 ## [Remap rules](remap-rules)
-Add/remove [remap rules](remap-rules).
+Add/Edit/Remove [remap rules](remap-rules).
 
 ## Analog sticks
 Change options for analog sticks 
-  * **Deadzone** - is used to prevent ANalog Stick drift / as threshold for button emulation. 
+  * **Deadzone** - is used to prevent Analog Stick drift / as threshold for **analog**\>**button** emulation. 
     * **Left Analog** (Default: **OFF**) - enable deadzone for Left Analog stick. Needed only for original input, as deadzone is automatically applied to remap rules.
     * **Left Analog - X Axis** (Default: **20**) - set deadzone (0-127) for Left Analog X Axis (left<>right movements)
     * **Left Analog - Y Axis** (Default: **20**) - set deadzone (0-127) for Left Analog Y Axis (up<>down movements)
