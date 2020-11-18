@@ -37,5 +37,5 @@ Change **reVita** settings
     * **Restore** (Default: **START**+**R1**) restore savegame from backup for current app.
     * **Remove backup** (Default: **NONE**) remove savegame backup for current app.
   * **Gyroscope**
-    * **Calibrate** (Default: **START**+**CIRCLE**) calibrate gyroscope for 'Flight/Racing' mode.
+    * **Calibrate** (Default: **START**+**CIRCLE**) calibrate gyroscope for **'Flight/Racing'** mode.
   
