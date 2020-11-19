@@ -1,5 +1,5 @@
 ## Navigation
-[HOME](HOME)
+* [HOME](HOME)
 * [Main Menu](Main-Menu)
   * [Profile](Profile)
     * [Remap rules](Remap-Rules)
