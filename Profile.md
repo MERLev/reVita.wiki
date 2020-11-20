@@ -75,6 +75,7 @@ Options for turbo mode
 ## Compatibility
 Compatibility options.
   * **Enable System buttons (hack)** (Default: **OFF**) - allows you to properly remap volume buttons. Could cause crash on app start and some other issues.
+  * **Limit buffers to 1 (hack)** (Default: **OFF**) - could solve rapid inputs in some games (God Eater Resurrection).
   * **Select/Cancel keys** (Default: **System default**) - allows to override Select/Cancel button layout on per-app basis. Unfortunately, it is rarly used by apps.
   * **Delayed start** (Default: **10**) - allows to delay (0-60 m) reVita initialization. Increasing it could fix app startup crashes.
   * **Prevent flicker** (Default: **ON**) - prevents menu flicker in some apps. Will cause double displayed fps in PSVShell, when reVita menu is open. Could cause stuck inputs, if both reVita and PSVShell menus are open.
