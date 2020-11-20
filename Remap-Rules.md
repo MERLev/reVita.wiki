@@ -46,7 +46,7 @@ Create / Edit / Remove remap rules here. Up to 50 remap rules are allowed per pr
   * **Swipe controlled with DPad** - emulates swipe, with touch point could be controlled with DPad. Select starting point using analog sticks / dpad. Touch pointer movement speed could be set under [Profile>Touch](Profile#touch)
 * **Back touch panel** - Rear touch panel actions, are same, as for **Front touch panel**.
 * **System actions** - allows you to set [Settings>Hotkeys](Settings#hotkeys), but on per-app basis.
-* **reVita settings** - allows to change some of current profile options. Changes want be saved though.
+* **reVita settings** - allows to change some of current profile options. Changes done are not saved though.
 * **Disabled** - do nothing. With **propagation** set to **OFF** (Which is by default), efectivly just disables original input.
 
 
