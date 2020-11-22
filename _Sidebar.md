@@ -1,5 +1,6 @@
 ## Navigation
 * [HOME](HOME)
+* [External Controllers](External-Controllers)
 * [Main Menu](Main-Menu)
   * [Profile](Profile)
     * [Remap rules](Remap-Rules)
