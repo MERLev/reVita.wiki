@@ -1,1 +1,1 @@
-[HOME](HOME) | | [Profile](Profile) | [Settings](Settings) | [Save Manager](Save-Manager) | [Developer](Developer) | [Credits](Credits)
+[HOME](HOME) | [External Controllers](External-Controllers) | [Profile](Profile) | [Settings](Settings) | [Save Manager](Save-Manager) | [Developer](Developer) | [Credits](Credits)
