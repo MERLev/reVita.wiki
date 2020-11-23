@@ -23,7 +23,9 @@ Create / Edit / Remove remap rules here. Up to 50 remap rules are allowed per pr
 * **Back touch panel** - Rear touch panel. Avaliable touch zones are same, as for **Front touch panel**.
 * **Gyroscope** 
   * **FPS/Camera mode** - this mode is aimed mostly to first/third person games. Gyroscope **left**/**right**/**up**/**down** should be remapped to corresponding directions of Analog stick, which controls camera. I don't see much reason into using **Roll Left**/**Roll Right** in this mode.
-  * **Flight/Racing mode** - this mode is aimed into Flight / Racing simulators. For racing games, map **Roll Left**/**Roll Right** to corresponding Analog stick directions. For Flight games remap **left**/**right**/**up**/**down** to corresponding Analog stick directions. This mode, requires from you to Calibrate you gyro oftenly - use corresponding [Hotkey](Hotkeys) or use [Profile>Gyroscope](Profile#gyroscope) menu to do it.
+  * **Flight/Racing mode** - this mode is aimed into Flight / Racing simulators. 
+    * For racing games, map **Roll Left**/**Roll Right** to corresponding Analog stick directions. 
+    * For Flight games remap **left**/**right**/**up**/**down** to corresponding Analog stick directions. This mode, requires from you to Calibrate you gyro oftenly - use corresponding [Hotkey](Hotkeys) or use [Profile>Gyroscope](Profile#gyroscope) menu to do it.
 
 ### Now, select what action should be triggered:
 * **Buttons** - [buttons](Buttons) and button combinations.
