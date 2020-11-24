@@ -14,7 +14,7 @@ Author recommends to go with [MiniVitaTV](https://github.com/TheOfficialFloW/Min
 
 ## Issues/Limitations/Fixes
 
-### ds34vita
+### MiniVitaTV
 
 - **PS4Link** crashing
   - No fix exists other then disabling **MiniVitaTV**
@@ -25,7 +25,7 @@ Author recommends to go with [MiniVitaTV](https://github.com/TheOfficialFloW/Min
 - Vita analogs are not working 
   - Use [this MiniVitaTV version](https://github.com/MERLev/MiniVitaTV/releases) 
 
-### MiniVitaTV
+### ds34vita
 
 - Pairing issues 
   - Unfortunately I was not able to reproduce/fix this. You can temporally switch to **ds4vita** / **MiniVitaTV** for pairing 
