@@ -31,7 +31,7 @@ Author recommends to go with [MiniVitaTV](https://github.com/TheOfficialFloW/Min
   - Unfortunately I was not able to reproduce/fix this. You can temporally switch to **ds4vita** / **MiniVitaTV** for pairing 
 - **L2 R2 L3 R3** not working / emulating in **Adrenaline** 
   1. Use official adrenaline settings to set backtouch as your **L2 R2 L3 R3**. 
-  2. Create reVita [remap rules](https://github.com/MERLev/reVita/wiki/remap-rules) 
+  2. Create reVita [remap rules](remap-rules) 
      - **'L2 > BackTouch TopLeft'**
      - **'R2 > BackTouch TopRight'**
      - **'L3 > BackTouch BottomLeft'**
