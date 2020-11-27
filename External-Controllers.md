@@ -3,8 +3,8 @@ Author recommends to go with [MiniVitaTV](https://github.com/TheOfficialFloW/Min
 
 |               | Vita + [MiniVitaTV](https://github.com/TheOfficialFloW/MiniVitaTV) | Vita + [ds34vita](https://github.com/MERLev/ds34vita) | PS TV |
 | ------------- | ------------- | ------------- | ------------- |
-| **Buttons remap** | + | + | + |
-| **Touch remap** | [ds4Touch](https://github.com/MERLev/ds4Touch) | + | [ds4Touch](https://github.com/MERLev/ds4Touch)<br>Emulate touch pointers disabled in quick menu |
+| **Buttons remap** | **+** | **+** | **+** |
+| **Touch remap** | [ds4Touch](https://github.com/MERLev/ds4Touch) | **+** | [ds4Touch](https://github.com/MERLev/ds4Touch)<br>Emulate touch pointers disabled in quick menu |
 | **Gyro remap** | [DS34Motion](https://github.com/MERLev/DS34Motion) | [DS34Motion](https://github.com/MERLev/DS34Motion) | [DS34Motion](https://github.com/MERLev/DS34Motion) |
 | **Vibration** | **+** | **-** | **+** |
 | **Max controllers** | **4** | **2** | **4** |
