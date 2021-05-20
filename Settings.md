@@ -14,6 +14,17 @@ Change **reVita** settings
   * **Themes** (Default: **DARK**) - select theme. Currently, only two themes are available, **DARK** and **LIGHT**, but they could be customised using text editor under **ux0:data/reVita/Themes** folder. 
 ## Popups
   Used to enable/disable popups.
+  * **General**
+    * **Allow popups** (Default: **ON**) - toggles the state of all popups.
+  * **Toggle individual popups**
+    * **Toggle RemaPSV2** (Default: **ON**) - toggles the state of this popup.
+    * **RemaPSV2 ready** (Default: **ON**) - toggles the state of this popup.
+    * **RemaPSV2 Loading** (Default: **OFF**) - toggles the state of this popup.
+    * **Profile Save** (Default: **ON**) - toggles the state of this popup.
+    * **Profile Load** (Default: **OFF**) - toggles the state of this popup.
+    * **Toggle secondary profile** (Default: **OFF**) - toggles the state of this popup.
+    * **Brightness** (Default: **ON**) - toggles the state of this popup.
+    * **Kill application** (Default: **ON**) - toggles the state of this popup.
 ## Hotkeys
   Used to set up global hotkeys using available [buttons](Buttons) combination.
   * **reVita**
